@@ -1,0 +1,118 @@
+/* Reset default styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background-color: #f7f7f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Chat wrapper for desktop view */
+.chat-wrapper {
+    width: 80%;
+    max-width: 1000px;   /* wider chat area */
+    height: 85vh;
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    box-shadow: 0 6px 30px rgba(0,0,0,0.15);
+    background-color: #fff;
+    overflow: hidden;
+}
+
+/* Chat container */
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* Chat messages box */
+#chat-box {
+    flex: 1;
+    padding: 25px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Message bubbles */
+.message {
+    max-width: 70%;
+    padding: 14px 18px;
+    border-radius: 20px;
+    word-wrap: break-word;
+    line-height: 1.5;
+    font-size: 16px;
+}
+
+/* User messages (right-aligned, blue) */
+.message.user {
+    align-self: flex-end;
+    background-color: #0b93f6;
+    color: #fff;
+    border-bottom-right-radius: 4px;
+    border-bottom-left-radius: 20px;
+}
+
+/* Bot messages (left-aligned, gray) */
+.message.bot {
+    align-self: flex-start;
+    background-color: #e5e5ea;
+    color: #000;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 20px;
+}
+
+/* Input container fixed at bottom */
+.input-container {
+    display: flex;
+    border-top: 1px solid #ddd;
+    padding: 12px 20px;
+    background-color: #fafafa;
+}
+
+/* Input field */
+#user-input {
+    flex: 1;
+    padding: 14px 18px;
+    font-size: 16px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* Send button */
+button {
+    margin-left: 15px;
+    padding: 14px 24px;
+    font-size: 16px;
+    border-radius: 12px;
+    border: none;
+    background-color: #0b93f6;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #0a7cd5;
+}
+
+/* Scrollbar style */
+#chat-box::-webkit-scrollbar {
+    width: 8px;
+}
+
+#chat-box::-webkit-scrollbar-thumb {
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 4px;
+}
